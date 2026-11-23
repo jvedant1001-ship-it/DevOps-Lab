@@ -1,0 +1,33 @@
+====================================
+       LINUX SYSTEM MONITOR
+====================================
+
+1. SYSTEM HOSTNAME
+black
+
+2. SYSTEM UPTIME
+ 22:39:40 up  1:30,  1 user,  load average: 0.06, 0.07, 0.03
+
+3. MEMORY USAGE
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       508Mi       6.7Gi       4.1Mi       537Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+4. DISK USAGE
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.5G  955G   1% /
+
+5. CPU INFORMATION
+Model name:                              13th Gen Intel(R) Core(TM) i5-13420H
+
+6. TOP 5 PROCESSES
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+vedant      1173 33.3  0.0   4952  3672 pts/0    S+   22:39   0:00 /bin/bash ./system-monitor.sh
+root          85  0.2  0.1  35164 12180 ?        Ss   21:08   0:12 /usr/lib/systemd/systemd-udevd
+root        1149  0.1  0.0  35168  6188 ?        S    22:35   0:00 (udev-worker)
+root        1150  0.1  0.0  35168  6188 ?        S    22:35   0:00 (udev-worker)
+root         320  0.0  0.0   3904  1560 ?        S    21:08   0:00 /init
+
+====================================
+       MONITORING COMPLETED
+====================================
