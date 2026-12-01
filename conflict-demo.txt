@@ -1,3 +1,4 @@
 Welcome to DevOps.
 Learning Git merge conflicts.
 This change was made by Developer A.
+This change was made by Developer B.
