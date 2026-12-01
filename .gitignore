@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# AWS credentials
+.aws/
+**/credentials
+**/config
+
+# SSH private keys
+*.pem
+id_rsa
+id_ed25519
+
+# Terraform files
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
